@@ -27,9 +27,9 @@ Accessibility · Human-in-the-Loop
 ### 🫧 Awards
 🥇 <b>최우수상</b> · 행정안전부장관상 — 대피록<br>
 🥇 <b>최우수상</b> · 한국경제신문사 사장상 — 지구다<br>
+🥇 <b>최우수상</b> · 고려대 지능정보 SW아카데미 학장상 — MOARD<br>
 🏅 <b>공감인기상</b> · 카카오 테크포임팩트 캠퍼스 — Hero · 다로리포터<br>
 📄 <b>KSC 2026 포스터 채택</b> — Alltology<br>
-🏅 <b>학장상</b> · 고려대 지능정보 SW아카데미 — MOARD<br>
 ✈️ <b>IITP 우수교육생 해외연수 선발</b> — GITEX Global 2025
 <br>
 <br>
