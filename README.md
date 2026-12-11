@@ -13,7 +13,7 @@
 </p>
 
 <h3 align="center">✦ Interests</h3>
-<p align="center">Backend Development · Applied AI · Accessibility</p>
+<p align="center">Backend · Applied AI · Accessibility</p>
 
 <h3 align="center">✦ Tech Stack</h3>
 <p align="center">
@@ -29,10 +29,10 @@
 
 <h3 align="center">✦ Projects</h3>
 <p align="center">
-  <strong><a href="https://github.com/ryeong03/pariview">PariView</a></strong> · 내게 편안한 영상 밝기와 소리 찾기<br>
-  <strong><a href="https://github.com/ryeong03/daro-reporter">Hero</a></strong> · 웨어러블과 AI 전화를 활용한 농촌 응급 모니터링<br>
-  <strong><a href="https://github.com/ryeong03/data-structures-tutoring">자료구조 튜터링</a></strong> · 공지부터 퀴즈까지 한곳에 모은 학습 공간<br>
-  <strong><a href="https://github.com/Ontology0/hanium-arbiter">Culture-Fit</a></strong> · AI 에이전트 간 의견 충돌과 승인 권한 조율
+  <strong><a href="https://github.com/ryeong03/pariview">PariView</a></strong> · 내게 맞는 영상 밝기와 소리 찾기<br>
+  <strong><a href="https://github.com/ryeong03/daro-reporter">Hero</a></strong> · 웨어러블·AI 전화로 농촌 응급 대응<br>
+  <strong><a href="https://github.com/ryeong03/data-structures-tutoring">자료구조 튜터링</a></strong> · 공지·퀴즈를 모은 학습 공간<br>
+  <strong><a href="https://github.com/Ontology0/hanium-arbiter">Culture-Fit</a></strong> · AI 에이전트 간 충돌·승인 조율
 </p>
 
 <h3 align="center">✦ GitHub Stats</h3>
