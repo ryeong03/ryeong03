@@ -33,7 +33,7 @@ Accessibility · Human-in-the-Loop
 <a href="https://github.com/ryeong03/alltology-rag"><img src="assets/award-ksc.svg" alt="KSC 2026 · 포스터 채택"></a><br>
 <sub><b>Alltology</b> · LLM 지식–문맥 충돌을 다루는 RAG 연구</sub>
 <br><br>
-<a href="https://github.com/Inisw6/moard-model"><img src="assets/award-korea.svg" alt="정보대학장상 · 고려대학교"></a><br>
+<a href="https://github.com/Inisw6/moard-model"><img src="assets/award-korea.svg" alt="고려대 지능정보 SW아카데미 학장상"></a><br>
 <sub><b>MOARD</b> · 고려대 지능정보 SW아카데미 6기 최종 프로젝트 경진대회 (2025.06)</sub>
 <br><br>
 <img src="assets/award-iitp.svg" alt="해외연수 선발 · IITP 우수교육생"><br>
