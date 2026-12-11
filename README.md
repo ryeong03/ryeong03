@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/ocean.svg" width="920" alt="ryeong03 · 잔잔하게 흐르는 바다">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/ocean.svg#still">
+    <img src="assets/ocean.svg" width="920" alt="ryeong03 · 잔잔하게 흐르는 바다">
+  </picture>
 </p>
 
 <p align="center">
@@ -26,6 +29,14 @@
 <h3 align="center">Interests</h3>
 <p align="center">Backend · Applied AI · Accessibility</p>
 
+<h3 align="center">Projects</h3>
+<p align="center">
+  <strong><a href="https://github.com/ryeong03/pariview">PariView</a></strong> · 내게 맞는 영상 밝기와 소리 찾기<br>
+  <strong><a href="https://github.com/ryeong03/daro-reporter">Hero</a></strong> · 농촌 응급 대응 · 카카오 테크포임팩트 연계<br>
+  <strong><a href="https://github.com/ryeong03/data-structures-tutoring">자료구조 튜터링</a></strong> · 공지·퀴즈를 모은 학습 공간<br>
+  <strong><a href="https://github.com/Ontology0/hanium-arbiter">Culture-Fit</a></strong> · AI 에이전트 간 충돌·승인 조율
+</p>
+
 <h3 align="center">Tech Stack</h3>
 <p align="center">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
@@ -37,14 +48,6 @@
   <br>
   <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL">
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" alt="AWS">
-</p>
-
-<h3 align="center">Projects</h3>
-<p align="center">
-  <strong><a href="https://github.com/ryeong03/pariview">PariView</a></strong> · 내게 맞는 영상 밝기와 소리 찾기<br>
-  <strong><a href="https://github.com/ryeong03/daro-reporter">Hero</a></strong> · 농촌 응급 대응 · 카카오 테크포임팩트 연계<br>
-  <strong><a href="https://github.com/ryeong03/data-structures-tutoring">자료구조 튜터링</a></strong> · 공지·퀴즈를 모은 학습 공간<br>
-  <strong><a href="https://github.com/Ontology0/hanium-arbiter">Culture-Fit</a></strong> · AI 에이전트 간 충돌·승인 조율
 </p>
 
 <h3 align="center">Stats</h3>
