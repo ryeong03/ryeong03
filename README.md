@@ -67,12 +67,9 @@ Accessibility · Human-in-the-Loop
   <img src="https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge" alt="DynamoDB">
 <br>
   <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge" alt="AWS"> 
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions"> 
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Vercel"> 
-  <img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&amp;logo=railway&amp;logoColor=white" alt="Railway">
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions">
 <br>
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch"> 
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&amp;logo=claude&amp;logoColor=white" alt="Claude"> 
   <img src="https://img.shields.io/badge/MCP-1E1E1E?style=for-the-badge" alt="MCP">
 <br>
 <br>
