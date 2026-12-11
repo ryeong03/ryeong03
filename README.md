@@ -9,7 +9,8 @@
 
 ### 🫧 Education
 Ewha Womans Univ.<br>
-Majoring in Computer Science and Engineering
+Majoring in Computer Science and Engineering<br>
+<sub>Korea Univ. 지능정보 SW아카데미 6기 수료 · AI 과정 (2025.02 – 06)</sub>
 <br>
 <br>
 
@@ -28,12 +29,19 @@ Accessibility · Human-in-the-Loop
 <br><br>
 <a href="https://github.com/ryeong03/alltology-rag"><img src="assets/award-ksc.svg" alt="KSC 2026 · 포스터 채택"></a><br>
 <sub><b>Alltology</b> · LLM 지식–문맥 충돌을 다루는 RAG 연구</sub>
+<br><br>
+<a href="https://github.com/Inisw6"><img src="assets/award-korea.svg" alt="정보대학장상 · 고려대학교"></a><br>
+<sub><b>MOARD</b> · 지능정보 SW아카데미 6기 프로젝트 경진대회 (2025.06)</sub>
+<br><br>
+<a href="https://github.com/isEarth"><img src="assets/award-hankyung.svg" alt="한국경제신문사장상 · 고려대 지능정보 SW아카데미"></a><br>
+<sub><b>지구다</b> · 지능정보 SW아카데미 6기 프로젝트 경진대회 (2025)</sub>
 <br>
 <br>
 
 ### 🫧 Projects
 <b>Hero · 다로리포터</b> — 심박 이상 감지 → AI 확인 전화 → 보건소 알림<br>
-<b>Moard</b> — 강화학습 기반 실시간 개인화 추천 플랫폼<br>
+<b>MOARD</b> — 강화학습 기반 실시간 개인화 추천 플랫폼<br>
+<b>지구다</b> — 파편화된 유튜브 지식을 구조화하는 플랫폼<br>
 <b>PariView</b> — 같은 장면을 비교하며 찾는 나만의 밝기·소리<br>
 <b>Alltology</b> — 검색 문서와 LLM 내부 지식이 충돌할 때<br>
 <b>Culture-Fit</b> <sub>한이음 드림업 2026</sub> — AI 에이전트 사이에서 사람이 결정할 순간 짚기<br>
