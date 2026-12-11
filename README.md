@@ -68,7 +68,6 @@ Accessibility · Human-in-the-Loop
 <a href="https://github.com/ewhahack"><img src="https://github.com/ewhahack.png?size=96" width="44" alt="ewhahack"></a>
 <a href="https://github.com/chaincrew-kr"><img src="https://github.com/chaincrew-kr.png?size=96" width="44" alt="ChainCrew"></a>
 <a href="https://github.com/Ewha-face-anonymizer"><img src="https://github.com/Ewha-face-anonymizer.png?size=96" width="44" alt="Ewha Face Anonymizer"></a>
-<a href="https://github.com/c-crew-game-Development-Team"><img src="https://github.com/c-crew-game-Development-Team.png?size=96" width="44" alt="C-Crew"></a>
 <br>
 <br>
 <b>팀 이음새</b> · 대피록 · 행안부 재난안전 AI 해커톤 최우수상<br>
@@ -76,8 +75,7 @@ Accessibility · Human-in-the-Loop
 <b>Ontology0</b> · Alltology 캡스톤 연구 · 한이음 Culture-Fit<br>
 <b>ewhahack</b> · 나라장터 법령 위반 탐지 대회 팀<br>
 <b>ChainCrew</b> · 블록체인 해커톤<br>
-<b>Ewha Face Anonymizer</b> · 등록한 얼굴만 남기는 얼굴 익명화 시스템<br>
-<b>C-Crew</b> · 게임 앱 「최고의 계산기사」
+<b>Ewha Face Anonymizer</b> · 등록한 얼굴만 남기는 얼굴 익명화 시스템
 <br>
 <br>
 
