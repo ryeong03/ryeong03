@@ -24,17 +24,20 @@ Accessibility · Human-in-the-Loop
 <a href="https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&amp;nttId=131514"><img src="assets/award-gold.svg" alt="최우수상 · 행정안전부장관상"></a><br>
 <sub><b>대피록</b> · 2026 재난안전 AI 학습데이터 활용 해커톤</sub>
 <br><br>
+<img src="assets/award-hankyung.svg" alt="최우수상 · 한국경제신문사 사장상"><br>
+<sub><b>지구다</b> · 한국경제신문 지능정보 SW 아이디어 경진대회 (2025.04)</sub>
+<br><br>
 <a href="https://kakao-impact-foundation.github.io/campus_2026_spring/gallery/ewha/"><img src="assets/award-kakao.svg" alt="공감인기상 · 카카오 테크포임팩트 캠퍼스"></a><br>
-<sub><b>Hero · 다로리포터</b> · 농촌 어르신 응급 안전망</sub>
+<sub><b>Hero · 다로리포터</b> · 테크포임팩트 캠퍼스 이화여대 성과발표회 (2026.06)</sub>
 <br><br>
 <a href="https://github.com/ryeong03/alltology-rag"><img src="assets/award-ksc.svg" alt="KSC 2026 · 포스터 채택"></a><br>
 <sub><b>Alltology</b> · LLM 지식–문맥 충돌을 다루는 RAG 연구</sub>
 <br><br>
-<a href="https://github.com/Inisw6"><img src="assets/award-korea.svg" alt="정보대학장상 · 고려대학교"></a><br>
-<sub><b>MOARD</b> · 지능정보 SW아카데미 6기 프로젝트 경진대회 (2025.06)</sub>
+<a href="https://github.com/Inisw6/moard-model"><img src="assets/award-korea.svg" alt="정보대학장상 · 고려대학교"></a><br>
+<sub><b>MOARD</b> · 고려대 지능정보 SW아카데미 6기 최종 프로젝트 경진대회 (2025.06)</sub>
 <br><br>
-<a href="https://github.com/isEarth"><img src="assets/award-hankyung.svg" alt="한국경제신문사장상 · 고려대 지능정보 SW아카데미"></a><br>
-<sub><b>지구다</b> · 지능정보 SW아카데미 6기 프로젝트 경진대회 (2025)</sub>
+<img src="assets/award-iitp.svg" alt="해외연수 선발 · IITP 우수교육생"><br>
+<sub><b>GITEX Global 2025</b> · IITP 대학·기업협력형 SW 아카데미 · 두바이 (2025.10)</sub>
 <br>
 <br>
 
