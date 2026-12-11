@@ -35,7 +35,7 @@ Accessibility · Human-in-the-Loop
 <b>Hero · 다로리포터</b> — 심박 이상 감지 → AI 확인 전화 → 보건소 알림<br>
 <b>PariView</b> — 같은 장면을 비교하며 찾는 나만의 밝기·소리<br>
 <b>Alltology</b> — 검색 문서와 LLM 내부 지식이 충돌할 때<br>
-<b>Culture-Fit</b> — AI 에이전트 사이에서 사람이 결정할 순간 짚기<br>
+<b>Culture-Fit</b> <sub>한이음 드림업 2026</sub> — AI 에이전트 사이에서 사람이 결정할 순간 짚기<br>
 <b>자료구조 튜터링</b> — 실제 피어 튜터링을 운영하는 서버리스 학습 공간
 <br>
 <br>
@@ -67,8 +67,8 @@ Accessibility · Human-in-the-Loop
 
 ### 🫧 Stats
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=ryeong03&amp;show_icons=true&amp;hide=stars&amp;hide_border=true&amp;layout=compact&amp;count_private=true&amp;bg_color=ffffff00&amp;title_color=9CD3FF&amp;text_color=C9D6E2&amp;icon_color=5FB8F5">
-  <img height="160" src="https://github-readme-stats-fast.vercel.app/api?username=ryeong03&amp;show_icons=true&amp;hide=stars&amp;hide_border=true&amp;layout=compact&amp;count_private=true&amp;bg_color=ffffff00&amp;title_color=0B3C6B&amp;text_color=33475B&amp;icon_color=2A8FDA" alt="ryeong03의 GitHub 활동 통계">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=ryeong03&amp;show_icons=true&amp;hide=stars&amp;hide_border=true&amp;hide_rank=true&amp;disable_animations=true&amp;count_private=true&amp;bg_color=ffffff00&amp;card_width=380&amp;custom_title=Ryeong%27s+GitHub+Stats&amp;title_color=9CD3FF&amp;text_color=C9D6E2&amp;icon_color=5FB8F5">
+  <img height="160" src="https://github-readme-stats-fast.vercel.app/api?username=ryeong03&amp;show_icons=true&amp;hide=stars&amp;hide_border=true&amp;hide_rank=true&amp;disable_animations=true&amp;count_private=true&amp;bg_color=ffffff00&amp;card_width=380&amp;custom_title=Ryeong%27s+GitHub+Stats&amp;title_color=0B3C6B&amp;text_color=33475B&amp;icon_color=2A8FDA" alt="ryeong03의 GitHub 활동 통계">
 </picture>
 
 </div>
