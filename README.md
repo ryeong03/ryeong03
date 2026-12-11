@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=blur&amp;height=300&amp;section=header&amp;text=Ryeong&amp;fontColor=FFFFFF&amp;fontSize=64&amp;color=_custom_gradient:0:4FB3E8,25:5FC8DF,50:74D6BD,75:9B8BE6,100:EE93BF" width="100%" alt="Ryeong">
+<img src="https://capsule-render.vercel.app/api?type=blur&amp;height=300&amp;section=header&amp;text=Ryeong&amp;fontColor=5C6FA3&amp;fontSize=64&amp;color=_custom_gradient:0:4FB3E8,25:5FC8DF,50:74D6BD,75:9B8BE6,100:EE93BF" width="100%" alt="Ryeong">
 
 </div>
 
@@ -35,28 +35,28 @@ Accessibility · Human-in-the-Loop
 <br>
 
 ### 🫧 Projects
-<a href="https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&amp;nttId=131514"><img src="https://img.shields.io/badge/%EB%8C%80%ED%94%BC%EB%A1%9D-B3D9F5?style=for-the-badge" alt="대피록"></a><br>
+<a href="https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&amp;nttId=131514"><img src="https://img.shields.io/badge/%EB%8C%80%ED%94%BC%EB%A1%9D-B3D9F5?style=flat-square" alt="대피록"></a><br>
 재난상황실의 대피 판단과 조치 근거를 기록하는 AI 서비스
 <br><br>
-<a href="https://github.com/ryeong03/daro-reporter"><img src="https://img.shields.io/badge/Hero%20%C2%B7%20%EB%8B%A4%EB%A1%9C%EB%A6%AC%ED%8F%AC%ED%84%B0-C3F0D7?style=for-the-badge" alt="Hero · 다로리포터"></a><br>
+<a href="https://github.com/ryeong03/daro-reporter"><img src="https://img.shields.io/badge/Hero%20%C2%B7%20%EB%8B%A4%EB%A1%9C%EB%A6%AC%ED%8F%AC%ED%84%B0-C3F0D7?style=flat-square" alt="Hero · 다로리포터"></a><br>
 심박 이상 감지 → AI 확인 전화 → 보건소 알림
 <br><br>
-<a href="https://github.com/Inisw6/moard-model"><img src="https://img.shields.io/badge/MOARD-D6CCF5?style=for-the-badge" alt="MOARD"></a><br>
+<a href="https://github.com/Inisw6/moard-model"><img src="https://img.shields.io/badge/MOARD-D6CCF5?style=flat-square" alt="MOARD"></a><br>
 강화학습 기반 실시간 개인화 추천 플랫폼
 <br><br>
-<a href="https://github.com/isEarth"><img src="https://img.shields.io/badge/%EC%A7%80%EA%B5%AC%EB%8B%A4-FAD4E4?style=for-the-badge" alt="지구다"></a><br>
+<a href="https://github.com/isEarth"><img src="https://img.shields.io/badge/%EC%A7%80%EA%B5%AC%EB%8B%A4-FAD4E4?style=flat-square" alt="지구다"></a><br>
 파편화된 유튜브 지식을 구조화하는 플랫폼
 <br><br>
-<a href="https://github.com/ryeong03/alltology-rag"><img src="https://img.shields.io/badge/Alltology-B3D9F5?style=for-the-badge" alt="Alltology"></a><br>
+<a href="https://github.com/ryeong03/alltology-rag"><img src="https://img.shields.io/badge/Alltology-B3D9F5?style=flat-square" alt="Alltology"></a><br>
 검색 문서와 LLM 내부 지식이 충돌할 때의 RAG 연구
 <br><br>
-<a href="https://github.com/Ontology0/hanium-arbiter"><img src="https://img.shields.io/badge/Culture-Fit-C3F0D7?style=for-the-badge" alt="Culture-Fit"></a><br>
+<a href="https://github.com/Ontology0/hanium-arbiter"><img src="https://img.shields.io/badge/Culture--Fit-C3F0D7?style=flat-square" alt="Culture-Fit"></a><br>
 한이음 드림업 · AI 에이전트 사이에서 사람이 결정할 순간 짚기
 <br><br>
-<a href="https://github.com/ryeong03/pariview"><img src="https://img.shields.io/badge/PariView-D6CCF5?style=for-the-badge" alt="PariView"></a><br>
+<a href="https://github.com/ryeong03/pariview"><img src="https://img.shields.io/badge/PariView-D6CCF5?style=flat-square" alt="PariView"></a><br>
 같은 장면을 비교하며 찾는 나만의 밝기·소리
 <br><br>
-<a href="https://github.com/ryeong03/data-structures-tutoring"><img src="https://img.shields.io/badge/%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0%20%ED%8A%9C%ED%84%B0%EB%A7%81-FAD4E4?style=for-the-badge" alt="자료구조 튜터링"></a><br>
+<a href="https://github.com/ryeong03/data-structures-tutoring"><img src="https://img.shields.io/badge/%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0%20%ED%8A%9C%ED%84%B0%EB%A7%81-FAD4E4?style=flat-square" alt="자료구조 튜터링"></a><br>
 실제 피어 튜터링을 운영하는 서버리스 학습 공간
 <br>
 <br>
