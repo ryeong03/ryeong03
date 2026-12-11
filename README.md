@@ -33,6 +33,7 @@ Accessibility · Human-in-the-Loop
 
 ### 🫧 Projects
 <b>Hero · 다로리포터</b> — 심박 이상 감지 → AI 확인 전화 → 보건소 알림<br>
+<b>Moard</b> — 강화학습 기반 실시간 개인화 추천 플랫폼<br>
 <b>PariView</b> — 같은 장면을 비교하며 찾는 나만의 밝기·소리<br>
 <b>Alltology</b> — 검색 문서와 LLM 내부 지식이 충돌할 때<br>
 <b>Culture-Fit</b> <sub>한이음 드림업 2026</sub> — AI 에이전트 사이에서 사람이 결정할 순간 짚기<br>
