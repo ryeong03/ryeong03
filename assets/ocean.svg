@@ -1,4 +1,4 @@
-<svg id="still" xmlns="http://www.w3.org/2000/svg" width="920" height="256" viewBox="0 0 920 256" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="256" viewBox="0 0 920 256" role="img" aria-labelledby="title">
   <title id="title">ryeong03</title>
   <style>
     @keyframes tide {
@@ -7,9 +7,9 @@
     }
 
     @media (prefers-reduced-motion: no-preference) {
-      :root:not(:target) .distant-waves { animation: tide 29s linear infinite; }
-      :root:not(:target) .middle-waves { animation: tide 21s linear infinite reverse; }
-      :root:not(:target) .near-waves { animation: tide 16s linear infinite; }
+      .distant-waves { animation: tide 29s linear infinite; }
+      .middle-waves { animation: tide 21s linear infinite reverse; }
+      .near-waves { animation: tide 16s linear infinite; }
     }
   </style>
   <defs>

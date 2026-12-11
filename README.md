@@ -1,6 +1,6 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/ocean.svg#still">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/ocean-still.png">
     <img src="assets/ocean.svg" width="920" alt="ryeong03 · 잔잔하게 흐르는 바다">
   </picture>
 </p>
