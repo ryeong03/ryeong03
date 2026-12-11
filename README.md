@@ -61,6 +61,26 @@ Accessibility · Human-in-the-Loop
 <br>
 <br>
 
+### 🫧 Organizations
+<a href="https://github.com/team-ieumsae"><img src="https://github.com/team-ieumsae.png?size=96" width="44" alt="팀 이음새"></a>
+<a href="https://github.com/Inisw6"><img src="https://github.com/Inisw6.png?size=96" width="44" alt="Inisw6"></a>
+<a href="https://github.com/Ontology0"><img src="https://github.com/Ontology0.png?size=96" width="44" alt="Ontology0"></a>
+<a href="https://github.com/ewhahack"><img src="https://github.com/ewhahack.png?size=96" width="44" alt="ewhahack"></a>
+<a href="https://github.com/chaincrew-kr"><img src="https://github.com/chaincrew-kr.png?size=96" width="44" alt="ChainCrew"></a>
+<a href="https://github.com/Ewha-face-anonymizer"><img src="https://github.com/Ewha-face-anonymizer.png?size=96" width="44" alt="Ewha Face Anonymizer"></a>
+<a href="https://github.com/c-crew-game-Development-Team"><img src="https://github.com/c-crew-game-Development-Team.png?size=96" width="44" alt="C-Crew"></a>
+<br>
+<br>
+<b>팀 이음새</b> · 대피록 · 행안부 재난안전 AI 해커톤 최우수상<br>
+<b>Inisw6</b> · MOARD · 고려대 지능정보 SW아카데미 6기<br>
+<b>Ontology0</b> · Alltology 캡스톤 연구 · 한이음 Culture-Fit<br>
+<b>ewhahack</b> · 나라장터 법령 위반 탐지 대회 팀<br>
+<b>ChainCrew</b> · 블록체인 해커톤<br>
+<b>Ewha Face Anonymizer</b> · 등록한 얼굴만 남기는 얼굴 익명화 시스템<br>
+<b>C-Crew</b> · 게임 앱 「최고의 계산기사」
+<br>
+<br>
+
 ### 🫧 Tech Stack
   <img src="https://img.shields.io/badge/TypeScript-B3D1F5?style=for-the-badge&amp;logo=typescript&amp;logoColor=1E4E8C" alt="TypeScript">
   <img src="https://img.shields.io/badge/Python-FFE9A8?style=for-the-badge&amp;logo=python&amp;logoColor=3B5B8A" alt="Python">
